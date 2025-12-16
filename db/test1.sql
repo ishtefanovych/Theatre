@@ -1,4 +1,3 @@
-USE theatre_db;
 
 INSERT INTO genres (name, description) VALUES
 ('Комедія', 'Легка та весела вистава'),
